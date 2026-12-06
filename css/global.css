@@ -17,8 +17,9 @@ body {
 }
 
 #container {
-	display: flex;
-	flex-direction: column;
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas: "header header" "menu content" "footer footer";
 	margin: auto;
 	max-width: 75%;
 	height: 100%;
@@ -26,14 +27,19 @@ body {
 	box-shadow: 3px 3px 3px #555;
 }
 
-#cabecalho, main, #rodape {
+#cabecalho, main, #rodape, aside {
 	padding: 15px;
 	margin: 0 15px;
 	text-align: center;
 }
 
-#cabecalho, main {
+#cabecalho {
 	border-bottom: 1px solid #333;
+}
+
+#cabecalho {
+	grid-area: header;
+	grid-column: 1 / span 2;
 }
 
 #cabecalho h2 {
@@ -52,10 +58,21 @@ body {
 	font-style: italic;
 }
 
+#container aside {
+	grid-area: menu;
+	border-right: 1px solid #333;
+}
+
 main {
-	flex-grow: 1;
+	grid-area: content;
+}
+
+#rodape {
+	grid-area: footer;
+	border-top: 1px solid #333;
 }
 
 #rodape p {
+	grid-column: 1 / span 2;
 	font-style: italic;
 }
