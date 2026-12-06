@@ -5,6 +5,7 @@
 	padding: 0;
 	box-sizing: border-box;
 	font-family: 'Libertinus Serif', serif;
+	font-weight: normal;
 }
 
 html, body {
@@ -25,26 +26,36 @@ body {
 	box-shadow: 3px 3px 3px #555;
 }
 
-#container header, #container main, #container footer {
+#cabecalho, main, #rodape {
 	padding: 15px;
 	margin: 0 15px;
 	text-align: center;
 }
 
-#container header, #container main {
+#cabecalho, main {
 	border-bottom: 1px solid #333;
 }
 
-#container header h2 {
-	font-size: 50px;
+#cabecalho h2 {
 	margin-bottom: 15px;
+	font-size: 50px;
 }
 
-#container header h3 {
+#cabecalho h3 {
+	margin-bottom: 20px;
 	font-weight: normal;
 	font-size: 20px;
 }
 
-#container main {
+#cabecalho p {
+	float: left;
+	font-style: italic;
+}
+
+main {
 	flex-grow: 1;
+}
+
+#rodape p {
+	font-style: italic;
 }
