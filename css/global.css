@@ -6,3 +6,45 @@
 	box-sizing: border-box;
 	font-family: 'Libertinus Serif', serif;
 }
+
+html, body {
+	height: 100%;
+}
+
+body {
+	background-color: #7d7768;
+}
+
+#container {
+	display: flex;
+	flex-direction: column;
+	margin: auto;
+	max-width: 75%;
+	height: 100%;
+	background-color: #fff7e0;
+	box-shadow: 3px 3px 3px #555;
+}
+
+#container header, #container main, #container footer {
+	padding: 15px;
+	margin: 0 15px;
+	text-align: center;
+}
+
+#container header, #container main {
+	border-bottom: 1px solid #333;
+}
+
+#container header h2 {
+	font-size: 50px;
+	margin-bottom: 15px;
+}
+
+#container header h3 {
+	font-weight: normal;
+	font-size: 20px;
+}
+
+#container main {
+	flex-grow: 1;
+}
