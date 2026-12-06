@@ -8,15 +8,16 @@
 </head>
 <body>
 	<section id="container">
-		<header>
+		<header id="cabecalho">
 			<h2>Blognícius</h2>
-			<h3><i>"Meu pequeno e informatizado emaranhado de pensamentos."</i></h3>
+			<h3>"Meu pequeno e informatizado emaranhado de pensamentos."</h3>
+			<p>6 de dezembro de 2026, 16:18.</p>
 		</header>
 		<main>
 			<h1>Página inicial</h1>
-			<p>Bem-vindo, usuário. Este é o meu espaço digital para apresentar projetos, publicar ideias, compartilhar interesses e imaginar como seria o mundo se fosse diferente.</p>
+			<p>Bem-vindo, usuário. Este é o meu espaço digital para apresentar projetos, publicar ideias, compartilhar interesses e imaginar como seria o mundo se fosse diferente. Escrevo e reflito sobre certos temas, como tecnologia da informação, geografia, história e política, além de obras e relatos pessoais. Use o menu ao lado para navegar pelo <i>website</i>.</p>
 		</main>
-		<footer>
+		<footer id="rodape">
 			<p>&copy; <?php echo date("Y"); ?> Vinícius Lima.</p>
 		</footer>
 	</section>
