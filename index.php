@@ -13,6 +13,29 @@
 			<h3>"Meu pequeno e informatizado emaranhado de pensamentos."</h3>
 			<p>6 de dezembro de 2026, 16:18.</p>
 		</header>
+		<aside>
+			<nav>
+				<h3>Temas</h3>
+				<ul>
+					<li>Tecnologia</li>
+					<li>Geografia</li>
+					<li>História</li>
+					<li>Política</li>
+				</ul>
+				<h3>Gêneros</h3>
+				<ul>
+					<li>Notícias</li>
+					<li>Projetos</li>
+					<li>Artigos</li>
+					<li>Comunicados</li>
+				</ul>
+				<h3>Outros</h3>
+				<ul>
+					<li>Sobre mim</li>
+					<li>Contato</li>
+				</ul>
+			</nav>
+		</aside>
 		<main>
 			<h1>Página inicial</h1>
 			<p>Bem-vindo, usuário. Este é o meu espaço digital para apresentar projetos, publicar ideias, compartilhar interesses e imaginar como seria o mundo se fosse diferente. Escrevo e reflito sobre certos temas, como tecnologia da informação, geografia, história e política, além de obras e relatos pessoais. Use o menu ao lado para navegar pelo <i>website</i>.</p>
