@@ -1,3 +1,8 @@
+<?php
+	require_once "conexao.php";
+
+	
+?>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -11,7 +16,7 @@
 		<header id="cabecalho">
 			<h2>Blognícius</h2>
 			<h3>"Meu pequeno e informatizado emaranhado de pensamentos."</h3>
-			<p>6 de dezembro de 2026, 16:18.</p>
+			<p><?php echo date("j").(date("j") == 1 ? ".º" : "")." de ".numeroParaMes(date("n")).date(" \d\\e Y").", ".date("H:i"); ?>.</p>
 		</header>
 		<aside>
 			<nav>
