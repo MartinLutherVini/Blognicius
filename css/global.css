@@ -27,7 +27,7 @@ body {
 	box-shadow: 3px 3px 3px #555;
 }
 
-#cabecalho, main, #rodape, aside {
+#cabecalho, main, #rodape {
 	padding: 15px;
 	margin: 0 15px;
 	text-align: center;
@@ -58,9 +58,21 @@ body {
 	font-style: italic;
 }
 
-#container aside {
+#menu {
 	grid-area: menu;
+	padding: 15px;
+	margin: 0 15px;
 	border-right: 1px solid #333;
+}
+
+#menu h3 {
+	margin-bottom: 5px;
+}
+
+#menu ul {
+	list-style-type: none;
+	text-align: left;
+	border-bottom: 1px solid #333;
 }
 
 main {
